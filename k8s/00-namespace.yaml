@@ -1,0 +1,15 @@
+# Namespace and application Secret for the CloudA platform.
+apiVersion: v1
+kind: Namespace
+metadata:
+  name: clouda
+---
+apiVersion: v1
+kind: Secret
+metadata:
+  name: clouda-secrets
+  namespace: clouda
+type: Opaque
+stringData:
+  jwt-secret: "cloud-armor-super-secret-key"
+  postgres-password: "postgres"
